@@ -1,0 +1,6 @@
+{
+  "name": "MaguMagu Baseball",
+  "description": "Fast-paced 3-inning arcade single-player web baseball game featuring pitching, batting timing, base running, and scoreboard tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
